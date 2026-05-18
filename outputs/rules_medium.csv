@@ -1,0 +1,5 @@
+antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
+frozenset({'hot drinks'}),frozenset({'bread'}),0.8,0.6,0.6,0.7499999999999999,1.2499999999999998,1.0,0.12,1.5999999999999994,1.0000000000000002,0.75,0.3749999999999998,0.875
+frozenset({'bread'}),frozenset({'hot drinks'}),0.6,0.8,0.6,1.0,1.25,1.0,0.12,inf,0.5,0.75,1.0,0.875
+frozenset({'hot drinks'}),frozenset({'milk'}),0.8,0.4,0.4,0.5,1.25,1.0,0.07999999999999996,1.2,0.9999999999999997,0.49999999999999994,0.16666666666666663,0.75
+frozenset({'milk'}),frozenset({'hot drinks'}),0.4,0.8,0.4,1.0,1.25,1.0,0.07999999999999996,inf,0.3333333333333332,0.49999999999999994,1.0,0.75

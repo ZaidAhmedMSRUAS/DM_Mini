@@ -1,0 +1,13 @@
+antecedents,consequents,antecedent support,consequent support,support,confidence,lift,representativity,leverage,conviction,zhangs_metric,jaccard,certainty,kulczynski
+frozenset({'bakery'}),frozenset({'dairy'}),1.0,0.6,0.6,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.8
+frozenset({'dairy'}),frozenset({'bakery'}),0.6,1.0,0.6,1.0,1.0,1.0,0.0,inf,0.0,0.6,0.0,0.8
+frozenset({'bakery'}),frozenset({'beverage'}),1.0,1.0,1.0,1.0,1.0,1.0,0.0,inf,0.0,1.0,0.0,1.0
+frozenset({'beverage'}),frozenset({'bakery'}),1.0,1.0,1.0,1.0,1.0,1.0,0.0,inf,0.0,1.0,0.0,1.0
+frozenset({'dairy'}),frozenset({'beverage'}),0.6,1.0,0.6,1.0,1.0,1.0,0.0,inf,0.0,0.6,0.0,0.8
+frozenset({'beverage'}),frozenset({'dairy'}),1.0,0.6,0.6,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.8
+"frozenset({'bakery', 'dairy'})",frozenset({'beverage'}),0.6,1.0,0.6,1.0,1.0,1.0,0.0,inf,0.0,0.6,0.0,0.8
+"frozenset({'bakery', 'beverage'})",frozenset({'dairy'}),1.0,0.6,0.6,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.8
+"frozenset({'beverage', 'dairy'})",frozenset({'bakery'}),0.6,1.0,0.6,1.0,1.0,1.0,0.0,inf,0.0,0.6,0.0,0.8
+frozenset({'bakery'}),"frozenset({'beverage', 'dairy'})",1.0,0.6,0.6,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.8
+frozenset({'dairy'}),"frozenset({'bakery', 'beverage'})",0.6,1.0,0.6,1.0,1.0,1.0,0.0,inf,0.0,0.6,0.0,0.8
+frozenset({'beverage'}),"frozenset({'bakery', 'dairy'})",1.0,0.6,0.6,0.6,1.0,1.0,0.0,1.0,0.0,0.6,0.0,0.8
